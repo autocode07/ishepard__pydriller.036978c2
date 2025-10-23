@@ -509,7 +509,7 @@ class Commit:
 
         :return: str hash
         """
-        return self._c_object.hexsha
+        return self._sha if hasattr(self, '_sha') else self._hash
 
     @property
     def author(self) -> Developer:
